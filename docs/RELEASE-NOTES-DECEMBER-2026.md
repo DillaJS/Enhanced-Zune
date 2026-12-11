@@ -1,4 +1,4 @@
-# Enhanced Zune 4.8 · December 2026
+# Enhanced Zune 4.8 - December 2026
 
 This update expands what you can play and organize in Zune, brings music discovery into your local Collection, and includes a full Windows installer.
 
