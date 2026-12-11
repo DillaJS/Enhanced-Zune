@@ -1,34 +1,19 @@
-> This rebuild preserves the RC7 payload. Our own contributions use 0BSD; that grant does not cover Microsoft or inherited third-party material. See [credits](CREDITS.md) and [license scope](LICENSE-SCOPE.md).
+# Building Enhanced Zune
 
-# Building the preserved RC7 installer
+## December 2026 Setup and Recovery
 
-## Exact installer rebuild
+The current installer targets x64 Windows. The [installer build guide](installer/README.md) gives the command, .NET SDK version, directory structure and checksum-pinned external inputs.
 
-Use x64 Windows, **.NET SDK 8.0.425**, and the Windows .NET Framework 4.x reference/runtime files expected by `Build-Setup.ps1`. The recorded script deliberately pins the compiler path. Changing compiler/reference inputs can change the output.
+The checked-in packager builds Setup and Recovery around the supplied frozen files. The documented rebuild verified all 344 enhancement files, 56 original installer files, the Desktop Runtime, and the matching manifests. Recovery reproduced the approved binary byte for byte. The repository’s Setup source generalizes an internal profile-path check, so the rebuilt wrapper has a different hash from the approved EXE even though the embedded files match.
 
-1. Obtain `Enhanced-Zune-1.0.0-rc.7-payload.zip` from the matching release assets. Check its hash against `release-manifest.json`.
-2. Create `build` in the repository root and copy that file to `build/payload.zip`. Do not extract the inner payload.
-3. From PowerShell in the repository root, run `./Build-Setup.ps1`.
-4. Compare `dist/Enhanced-Zune-Setup-1.0.0-rc.7.exe` with the installer hash in `release-manifest.json`.
+## Edit individual enhancements
 
-This compiles the installer only. It does not launch it, modify installed Zune, regenerate all historical patches, or install prerequisites. The original engineering ZIP already includes the same payload if preferred.
+- [Desktop, settings and appearance](Enhancements/December/Desktop)
+- [Music playback, Smart DJ and metadata](Enhancements/December/Music)
+- [Video playback and metadata](Enhancements/December/Video)
 
-## Editable playback implementation
+Some components build independently. Integrations with the original Zune runtime can require compatible references, pinned binaries, an external toolchain or a signing key. See the [source coverage](docs/SOURCE-COVERAGE.md) for the boundary of each build.
 
-`Enhancements/CrossfadeHost` contains the audio helper. It pins NAudio 2.2.1 and runtime 8.0.31. Restore the host with `dotnet restore Enhancements/CrossfadeHost/Host.csproj --locked-mode`, then publish with `dotnet publish Enhancements/CrossfadeHost/Host.csproj -c Release --no-restore`. Package restore may access NuGet. Review pinned dependencies before using changed versions.
+## Historical RC7
 
-The simulated audio/output tests run with:
-
-```powershell
-dotnet run --project Enhancements/Tests/Tests.csproj -- ./artifacts/audio-tests
-```
-
-They generate tone files and use a simulated output device; they do not open Zune or exercise a real audio device. That command covers the tests included by `Tests.csproj`, not every other `.cs` fixture in the directory. Historical bridge/repeat fixtures need their original CLR 2 test harness and supplied references; see [REBUILD.md](REBUILD.md).
-
-## Separate, incomplete historical payload regeneration
-
-`Build-RC7-Payload.py`, `Reconstruct.py`, `Finalize.py` and several transaction-test scripts reference the original private engineering workspace. They are retained for inspection, **not** advertised as standalone public build commands. Some inspect an installed Zune or require Microsoft files and prior-release fixtures. Do not run them against a working installation to try to fix missing dependencies.
-
-The public installer rebuild does not require those commands. Full regeneration of modified signed components additionally requires compatible original inputs, reference assemblies, resources and a signing key. A replacement key changes identities/hashes. Original private keys and Microsoft binaries are not supplied.
-
-For full historical detail, read [REBUILD.md](REBUILD.md) and [source coverage](docs/SOURCE-COVERAGE.md).
+The earlier installer can be rebuilt using the [RC7 build guide](docs/BUILDING-RC7.md). See [REBUILD.md](REBUILD.md) for the historical signed integration and payload details.

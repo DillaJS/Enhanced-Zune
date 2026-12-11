@@ -2,6 +2,14 @@
 
 # Changelog
 
+## December 2026
+
+- Add broader audio and image format support, local Smart DJ mixes, visible Shuffle All queues, and Music and Podcast playback controls.
+- Add Internet Radio, more slideshow controls, and Light mode switches with media-specific manual scanning.
+- Add libmpv video playback, subtitle and chapter controls, per-video adjustments, movie and TV metadata search, and multi-episode file assignment.
+- Add Explorer-style Collection ordering, Date added song sorting, per-media folder exclusions and Collection Summary.
+- Include the December desktop theme and Auto scale corrections, full Windows Setup and matching Recovery. [Full release notes](docs/RELEASE-NOTES-DECEMBER-2026.md)
+
 ## 1.0.0 RC7 — published update candidate
 
 - Repair repeat one so clicking a different item works and playlist audio remains consistent with the displayed track.

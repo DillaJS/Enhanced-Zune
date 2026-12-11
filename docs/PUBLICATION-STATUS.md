@@ -1,9 +1,9 @@
-# Release status and history
+# Enhanced Zune release history
 
-- **RC6.2:** the first publicly shared installer, with the known Repeat One defect. Preserved on GitHub as a historical prerelease. Its GitHub publication date is the date of this repository publication, not a claim about the original upload date.
-- **RC7:** the newer published release candidate, with the Repeat One repair and optional crossfading. Both versions are marked prereleases rather than stable releases.
-- The existing website still offers RC6.2 according to the project owner; publishing on GitHub does not change that website.
+- **December 2026** is prepared as a local source and release draft. [Draft release notes](RELEASE-NOTES-DECEMBER-2026.md)
+- **RC7** is the latest published candidate on GitHub. It repaired Repeat One and added optional crossfading. [RC7 release](https://github.com/DillaJS/Enhanced-Zune/releases/tag/v1.0.0-rc.7)
+- **RC6.2** was the first publicly shared installer. It remains a historical prerelease with a known Repeat One defect. [RC6.2 release](https://github.com/DillaJS/Enhanced-Zune/releases/tag/v1.0.0-rc.6.2)
 
-The preserved Git history begins with RC7 engineering-source import and documentation checkpoints. The RC6.2 branch imports the matching preserved source snapshot; it is not invented chronological development history. Release timestamps have not been backdated.
+The Git history starts with the preserved RC7 source import and review checkpoints. The historical RC6.2 snapshot and current December work are recorded from their preserved packages.
 
-The unknown original dark-theme creator remains credited without an invented identity or permission grant. Our own subsequent contributions use 0BSD; see `LICENSE-SCOPE.md` for third-party exclusions.
+[Credits and provenance](../CREDITS.md) · [Source coverage](SOURCE-COVERAGE.md)

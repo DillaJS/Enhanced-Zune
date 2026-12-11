@@ -1,0 +1,18 @@
+{
+  "release": "Enhanced Zune December 2026",
+  "artifacts": {
+    "EnhancedMusic/ZuneMusicHost.exe": "523F6999E9FBA7E85B650AC380AC69D6C8974866E69F044213D43CE4BFBDB59A",
+    "EnhancedMusic/SmartDj/ZuneSmartDjHost.exe": "59BAFA8D9827E7BBEF161B3CE95EDE649D405709FF856044E52DE3F3D7DC6F0A",
+    "EnhancedMusic/SmartDj/zune-bliss-worker.exe": "7D029AB249A4B842BFAB49EE5A26FD5BE63449E345EB05F34512B7B74A18EC1D",
+    "EnhancedMusic/AlbumInfo/ZuneAlbumInfoProvider.exe": "3734FCE6A4649DD007C24600E7E12B18262830473D3BD13BA9CE1FC5E44AC629",
+    "ZuneModernMusicTransport.dll": "425EB1D09E76CCF5AF6563A7E917685275650FDBB0F203940E1EDB5E65DF39DA",
+    "Microsoft/Zune/LocalArtistPhotos/ZuneLocalArtistPhotos.dll": "9EAE7A6FB81105BA6A3C0A759BAC37A0B5015390E66EFE3692A1B082C30FB33B",
+    "Microsoft/Zune/LocalArtistPhotos/ZuneArtistPhotoDownloader.exe": "C79BB23A467400867368E6F4ABA80F4AD068746E1D97DA5B7279F215F623EF69"
+  },
+  "rebuild_checks": {
+    "dotnet_projects_built": 5,
+    "gain_check_passed": true,
+    "bliss_worker_cargo_check_locked_offline_passed": true,
+    "volume_patch_matches_release_bytes": true
+  }
+}

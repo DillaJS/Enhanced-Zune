@@ -2,6 +2,8 @@
 
 The Enhanced Zune project's own code, documentation and other original contributions are licensed under **0BSD**, as set out in `LICENSE`. They may be used, copied, modified and redistributed for any purpose, with or without fee. Attribution to the project owner or a separate permission request is not required by 0BSD.
 
+Files carrying their own license notices follow those notices. In the December additions this includes the GPL-3.0-only Bliss adapter. See the [dependency credits and source links](CREDITS.md#december-engines-and-dependencies).
+
 This grant covers only contributions the project can license. It does not relicense:
 
 - Microsoft's Zune software, Iris/UIX framework, branding, fonts, original assets, or Microsoft-origin portions of modified files.

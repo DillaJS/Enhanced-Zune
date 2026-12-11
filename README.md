@@ -1,50 +1,27 @@
 # Enhanced Zune 4.8
 
-Enhancements for the original **Microsoft Zune 4.8.2345 x64** desktop application on **Windows 10 and 11**. Familiar Zune, with display, customization, responsiveness and playback improvements—not a new player or a restoration of discontinued online services.
+Enhanced Zune extends the original Microsoft Zune desktop application for Windows 10 and 11. Play more formats, discover music in your own library, organize movies and TV shows, and make Zune look and work the way you want.
 
-[Download RC7](https://github.com/DillaJS/Enhanced-Zune/releases/tag/v1.0.0-rc.7) · [Installation](INSTALLING.md) · [Features](FEATURES.md) · [Build from source](BUILDING.md) · [Report a problem](https://github.com/DillaJS/Enhanced-Zune/issues/new/choose)
+[Features](FEATURES.md) · [Installation](INSTALLING.md) · [Build from source](BUILDING.md) · [Changelog](CHANGELOG.md) · [Previously published releases](https://github.com/DillaJS/Enhanced-Zune/releases)
 
-![Enhanced Zune Collection with the optional dark theme](docs/images/collection-dark.png)
+![Enhanced Zune Collection with the Dark theme](docs/images/collection-dark.png)
 
-## What's improved?
+## December 2026 update
 
-- **Display:** interface scaling from 100% to 400%, clearer controls and artwork, an optional dark theme, and three custom-background slots.
-- **Artwork:** Basic, Balanced and Premium decode-quality choices; local artist photos; improved local Mixview artwork and navigation.
-- **Responsiveness:** a renderer fairness repair addressing the investigated input stalls, while retaining graphics choices and animations.
-- **Playback:** repeat-current-item controls; RC7 repairs repeat-one selection/playlist behavior and adds optional crossfading with a 0–10 second control.
-- **Installation:** original-media extraction/verification, Windows prerequisite assistance, verified program-file backups, repair and recovery.
+- **Music and podcasts** gain broader format support, bass boost, playback shortcuts, and up to 200% music volume with optional peak limiting. Podcasts remember your speed and place.
+- **Smart DJ** analyzes your local tracks to build mixes. Quickplay’s five Smart DJ slots work in every region, and Mixview connects to your Collection.
+- **Videos** gain a libmpv playback engine, audio and subtitle tracks, chapter markers, a longer seek bar, and picture, size and sync controls. Find Video Info can match movies and TV episodes, including multiple episodes in one file.
+- **Pictures** gain more file formats and sizing modes, plus a slideshow speed slider next to the playback controls.
+- **Collection** gains Windows Explorer-style A–Z ordering, Date added sorting in Artists and Albums, folder exclusions, and a library change summary.
+- **Appearance** includes Auto scaling, Dark and White themes, three custom backgrounds and three image-quality levels. Light mode lets you put scans, optional background work and device sync under manual control.
+- **Setup and Recovery** install or upgrade Zune, assist with missing Windows media components, and preserve program files for recovery.
 
-See the [feature list](FEATURES.md), [screenshots and comparisons](docs/SCREENSHOTS.md), and [technical explanations](docs/HOW-IT-WORKS.md). There is no claim of universally eliminated lag, restored sign-in/Marketplace services, or device artist-photo synchronization.
+[December release notes](docs/RELEASE-NOTES-DECEMBER-2026.md) · [Known limitations](KNOWN-LIMITATIONS.md)
 
-## Versions
+## Source and credits
 
-| Version | Status and important difference |
-| --- | --- |
-| **RC6.2** | First publicly shared version. Includes a known Repeat One defect: explicit track selection can be blocked, or playlist audio can advance while old metadata stays visible. Preserved as the historical baseline. |
-| **RC7** | Newer published release candidate. Repairs Repeat One and adds optional crossfading, off by default. [RC7 downloads](https://github.com/DillaJS/Enhanced-Zune/releases/tag/v1.0.0-rc.7). |
+The repository includes the RC7 engineering work and December installer, desktop, music and video source. The build guide identifies components you can rebuild and the external inputs they require. [Build guide](BUILDING.md) · [Source coverage](docs/SOURCE-COVERAGE.md)
 
-The existing website still offers RC6.2 according to the project owner. Preparing this repository does not update that website. See [changelog](CHANGELOG.md) and [release status](docs/PUBLICATION-STATUS.md). Both versions are release candidates.
+Enhanced Zune’s own contributions use [0BSD](LICENSE). Microsoft Zune, the inherited dark-theme modification, and third-party engines retain their own terms. The original creator of the inherited dark modification remains unknown. [Credits](CREDITS.md) · [License scope](LICENSE-SCOPE.md)
 
-## Install or update
-
-Use the appropriate installer from [Releases](https://github.com/DillaJS/Enhanced-Zune/releases), and check its SHA-256 against that release's `SHA256SUMS.txt`. Original Microsoft installation media is not bundled.
-
-Close Zune first. When updating a previous enhancement version, use **Restore originals**, then **Install / verify**, keeping the verified backup. Do not manually delete or bypass an unknown-file warning. Read [INSTALLING.md](INSTALLING.md) for first installation, updates, prerequisites and recovery.
-
-Crossfading in RC7 is under **Settings → Software → General → Crossfading**. It starts off, supports local audio, and follows pause, seek, volume and mute. It does not overlap a different track in Repeat One mode. The helper's runtime is bundled; a separate .NET 8 installation is not needed to use it.
-
-## Source transparency
-
-This repository contains installer source and the editable repeat-one repair/crossfade implementation, build scripts, tests and documentation. **Some older enhancements remain frozen binary patches, not complete editable source.** Recompiling the installer around those preserved patches is different from regenerating every patched component from source. [SOURCE-COVERAGE.md](docs/SOURCE-COVERAGE.md) identifies the available source and gaps.
-
-The documented toolchain reproduces the preserved RC7 installer byte for byte. See [BUILDING.md](BUILDING.md) and [verification limits](docs/VERIFICATION.md). Reproducibility is useful evidence, not a blanket safety guarantee.
-
-Git history preserves the local repository-preparation checkpoints. Release snapshots are imported from preserved packages; no invented earlier development history or backdated commits are presented.
-
-## Credits and license
-
-Microsoft and its licensors created Zune and its original assets. Our development started from a **pre-existing third-party dark-themed resource DLL, creator unknown**. The project owner did not create that original dark modification. Our later fixes, integration and additions are distinguished in [CREDITS.md](CREDITS.md) and the [provenance audit](docs/ATTRIBUTION-AUDIT.md).
-
-**Our own contributions use [0BSD](LICENSE): use, modify and redistribute them without requesting permission or giving the project owner credit.** This does not license Microsoft's components, inherited dark-theme work, dependencies or other third-party assets. See [LICENSE-SCOPE.md](LICENSE-SCOPE.md) and [licensing disclosures](LICENSING-AND-SOURCES.md).
-
-This is an independent community project, not affiliated with or supported by Microsoft. Bug reports and feature requests are welcome through [Issues](https://github.com/DillaJS/Enhanced-Zune/issues); remove personal information before attaching logs or screenshots.
+This is an independent community project. [Report an issue](https://github.com/DillaJS/Enhanced-Zune/issues)

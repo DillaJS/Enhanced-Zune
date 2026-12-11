@@ -1,0 +1,99 @@
+{
+  "Format": "EnhancedZune.InstallerInputs.1",
+  "Version": "enhanced-zune-final-2026-12-11",
+  "CompilerSdk": "8.0.428",
+  "ReferenceOutputs": [
+    {
+      "Name": "Enhanced-Zune-Setup.exe",
+      "Bytes": 487285760,
+      "SHA256": "B6B6A684691D5ADBF593B32DEB64582F803A1B6D72A927B25E67DEFE1D651A38"
+    },
+    {
+      "Name": "Enhanced-Zune-Recovery.exe",
+      "Bytes": 3223040,
+      "SHA256": "5DC666D2AB520F48DF64711566B3674F2210C2CCEF3D643C51ED1704F6ED9A38"
+    }
+  ],
+  "Files": [
+    {
+      "Path": "setup/payload.zip",
+      "Bytes": 306899199,
+      "SHA256": "1FDB73F01FED2C25358A437A6E890747A237ED0AC5A62C23F2125EE0423A7629"
+    },
+    {
+      "Path": "setup/original-zune-x64.zip",
+      "Bytes": 121438642,
+      "SHA256": "A7499C627121A2A68207EDCA59CE495E246531F4F8ED56C1321CDC9A609B574F"
+    },
+    {
+      "Path": "release-payload/release-manifest.json",
+      "Bytes": 3061138,
+      "SHA256": "118DF0D56FFDABAD58751150D3913B839759E46A06AB826B0E12C16A06E86A43"
+    },
+    {
+      "Path": "prerequisites/windowsdesktop-runtime-8.0.31-win-x64.exe",
+      "Bytes": 58715896,
+      "SHA256": "C375DFD80A967405CFEFF634912C1FCCC56261CE3D9209EA473F60A21184D1CC"
+    },
+    {
+      "Path": "visual-reference/Installer.ico",
+      "Bytes": 73367,
+      "SHA256": "A6F403466773FFEFDE152223FF1F484702C1B772D4234C140E873D4699E1FBF1"
+    },
+    {
+      "Path": "visual-reference/zunesetup_exe-2-410x152.png",
+      "Bytes": 15363,
+      "SHA256": "92BFE396BC3062C9861B93D881941B3ED6AA89DB51A0239E6793E925D1BE90A2"
+    },
+    {
+      "Path": "visual-reference/zunesetup_exe-3-90x35.png",
+      "Bytes": 2105,
+      "SHA256": "F9CB52B30F2EE111C077A06B4867150F8054BDDDCF4CD84811DA352E8A468553"
+    },
+    {
+      "Path": "visual-reference/zunesetup_exe-5-62x25.png",
+      "Bytes": 316,
+      "SHA256": "7A82C48BC890A950D933ADABDCE0F14E703EE84BF3D8B874610610740D342940"
+    },
+    {
+      "Path": "visual-reference/zunesetup_exe-6-62x25.png",
+      "Bytes": 308,
+      "SHA256": "8743342AE6B0626229A8DA9D4C9E011625E2D1F9C45E0EB2F6435230D0FE4A8D"
+    },
+    {
+      "Path": "visual-reference/zunesetup_exe-17-360x5.png",
+      "Bytes": 172,
+      "SHA256": "1DB72BF717C91D6D10362F820466C712792854938666F55EF639C345DC7B8045"
+    },
+    {
+      "Path": "visual-reference/zunesetup_exe-18-360x5.png",
+      "Bytes": 242,
+      "SHA256": "74BB9F314188A09F862BE56CC39EDC664AB1D0CA46B7DE6616FE7956BBBD7A2C"
+    },
+    {
+      "Path": "recovery/assets/Recovery.ico",
+      "Bytes": 84265,
+      "SHA256": "EED32CB3349D65BAF6C3FBFD33B234EA20160F3984B0F2ABA7857E2C9D826D84"
+    },
+    {
+      "Path": "recovery/assets/zunesetup_exe-2-410x152.png",
+      "Bytes": 15363,
+      "SHA256": "92BFE396BC3062C9861B93D881941B3ED6AA89DB51A0239E6793E925D1BE90A2"
+    },
+    {
+      "Path": "recovery/assets/zunesetup_exe-3-90x35.png",
+      "Bytes": 2105,
+      "SHA256": "F9CB52B30F2EE111C077A06B4867150F8054BDDDCF4CD84811DA352E8A468553"
+    },
+    {
+      "Path": "recovery/assets/zunesetup_exe-5-62x25.png",
+      "Bytes": 316,
+      "SHA256": "7A82C48BC890A950D933ADABDCE0F14E703EE84BF3D8B874610610740D342940"
+    },
+    {
+      "Path": "recovery/assets/zunesetup_exe-6-62x25.png",
+      "Bytes": 308,
+      "SHA256": "8743342AE6B0626229A8DA9D4C9E011625E2D1F9C45E0EB2F6435230D0FE4A8D"
+    }
+  ]
+}

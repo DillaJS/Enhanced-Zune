@@ -1,5 +1,15 @@
 # Known limitations
 
+## December 2026 update
+
+- Video displays in SDR. The playback engine converts HDR sources to SDR for Zune’s output rather than outputting native HDR.
+- The Movies gallery can briefly refresh its posters after startup.
+- Original online Zune services remain discontinued. Smart DJ and Mixview use the local Collection. Artist photos are a desktop feature.
+- Setup targets Windows x64. Optional Windows media features still depend on the servicing sources and policy on the machine. The exact final bundle was verified, and a closely related build was exercised in clean and stock-upgrade scenarios. A complete live install and recovery matrix for every supported Windows configuration has not been run.
+- The source builds individual components and the installer around frozen inputs. See [source coverage](docs/SOURCE-COVERAGE.md).
+
+## Historical RC7 installer and playback
+
 This is a community release candidate. A successful prerequisite check does not prove a clean Zune installation or playback works on every Windows build.
 
 - Actual missing-.NET, missing-media, Windows N and Windows 11 26H1 standalone installation/reboot scenarios need disposable-system tests. Automated tests cover decisions/routing, native file inspection, read-only detection on Windows 11 25H2, and the production servicing script with all Windows queries/mutations replaced by mocks. Actual feature installation/download/UAC/reboot remains untested.

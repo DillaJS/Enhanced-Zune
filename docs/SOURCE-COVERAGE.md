@@ -1,4 +1,16 @@
-# What source is available?
+# December 2026 source coverage
+
+| Area | Editable source | Build inputs and limits |
+| --- | --- | --- |
+| Setup and Recovery | [Packager, installer engine, prerequisite handling, hardware classification and profile defaults](../installer/README.md) | Repackage using separately supplied originals, payload, runtime and artwork pinned by SHA-256. Recovery reproduces exactly. The public Setup verifier uses a generalized profile-path check. |
+| Desktop | [Auto scale, builtin backgrounds, themed controls, slideshow captions, Music volume and Light mode scan](../Enhancements/December/Desktop/README.md) | Resource and IL patchers need compatible baselines. Signed managed patches need the matching project key. The Music and Video native scan integrations remain supplied inputs. |
+| Music | [Playback host, Smart DJ host and Bliss adapter, album-info worker, and scoped volume and artist-photo patchers](../Enhancements/December/Music/README.md) | Native decoder libraries, exact Bliss upstream revision and some signed integration components are supplied separately. |
+| Video | [Native libmpv backend, managed size refresh and Finder source, and portable tag worker](../Enhancements/December/Video/README.md) | libmpv headers, the EVR import library, signed Zune references, UIX resource integration and other companion components are supplied separately. |
+| Other December enhancements | Product documentation and frozen package inputs | Some Pictures, Podcasts, Radio, media import, library, artwork and desktop changes remain in frozen integration components. There is no complete one-command rebuild of the entire enhancement payload. |
+
+The source package carries the previous RC7 snapshot and the December additions. Microsoft application source, new prebuilt components, user media and private signing material are outside the December source package. See [license scope](../LICENSE-SCOPE.md) and [third-party dependencies](../CREDITS.md).
+
+## Historical RC7 source coverage
 
 This table describes the preserved RC7 engineering package. It distinguishes implementation source from frozen shipping inputs. It does not claim that all surviving development folders have already been recovered or audited.
 

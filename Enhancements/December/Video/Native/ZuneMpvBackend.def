@@ -1,0 +1,14 @@
+EXPORTS
+    ZuneMpv_ApplyVideoPreferences @1
+    ZuneMpv_Close @2
+    ZuneMpv_Command @3
+    ZuneMpv_Create @4
+    ZuneMpv_Destroy @5
+    ZuneMpv_GetChapters @6
+    ZuneMpv_GetSnapshot @7
+    ZuneMpv_GetTracks @8
+    ZuneMpv_LoadSubtitle @9
+    ZuneMpv_Open @10
+    ZuneMpv_SeekChapter @11
+    ZuneMpv_SetSubtitleDelay @12
+    ZuneMpv_VideoAdjustment @13

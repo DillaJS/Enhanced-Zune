@@ -1,0 +1,7 @@
+<Project Sdk="Microsoft.NET.Sdk">
+<PropertyGroup><OutputType>Exe</OutputType><TargetFramework>net8.0-windows</TargetFramework><ImplicitUsings>enable</ImplicitUsings><Nullable>enable</Nullable><AllowUnsafeBlocks>true</AllowUnsafeBlocks><PlatformTarget>x64</PlatformTarget><AssemblyName>ZuneMusicHost</AssemblyName><RestorePackagesWithLockFile>true</RestorePackagesWithLockFile><RuntimeIdentifier>win-x64</RuntimeIdentifier></PropertyGroup>
+<ItemGroup><PackageReference Include="TagLibSharp" Version="2.3.0" /><PackageReference Include="NAudio.Core" Version="2.2.1" /><PackageReference Include="NAudio.Wasapi" Version="2.2.1" /><PackageReference Include="FFmpeg.AutoGen" Version="7.0.0" /><PackageReference Include="SoundTouch.Net" Version="2.3.2" /></ItemGroup>
+<Target Name="KeepLgplDependenciesReplaceable" BeforeTargets="_ComputeFilesToBundle">
+<ItemGroup><ResolvedFileToPublish Update="@(ResolvedFileToPublish)" Condition="'%(ResolvedFileToPublish.FileName)%(ResolvedFileToPublish.Extension)' == 'TagLibSharp.dll' Or '%(ResolvedFileToPublish.FileName)%(ResolvedFileToPublish.Extension)' == 'SoundTouch.Net.dll' Or '%(ResolvedFileToPublish.FileName)%(ResolvedFileToPublish.Extension)' == 'FFmpeg.AutoGen.dll'"><ExcludeFromSingleFile>true</ExcludeFromSingleFile></ResolvedFileToPublish></ItemGroup>
+</Target>
+</Project>

@@ -24,6 +24,14 @@ This describes later work on top of Microsoft Zune and the inherited dark baseli
 
 The optional crossfade helper uses NAudio 2.2.1 and the Microsoft .NET runtime. Their upstream notices remain in `ZuneCrossfade-Licenses.txt`. Those licenses do not license Microsoft Zune, inherited dark artwork, or unrelated project content. AI-assisted development does not change these attribution boundaries.
 
+## December engines and dependencies
+
+- [mpv/libmpv](https://github.com/mpv-player/mpv/tree/a687796d9d0efded1787d497167facd462b8f2ee) powers video playback. The frozen installer uses the GPL/full x64 build from [zhongfly/mpv-winbuild](https://github.com/zhongfly/mpv-winbuild/releases/tag/2026-11-02-a687796d9d). Its [build workflow record](https://github.com/zhongfly/mpv-winbuild/actions/runs/41391545844) identifies how that binary was built.
+- [FFmpeg](https://ffmpeg.org/) decodes audio, and [FFmpeg.AutoGen](https://github.com/Ruslan-B/FFmpeg.AutoGen) supplies the managed bindings. The Music payload includes separate license files for both.
+- [NAudio](https://github.com/naudio/NAudio) supplies the Windows audio output integration. [SoundTouch.Net](https://github.com/owoudenberg/soundtouch.net) supplies time stretching for adjustable playback speed.
+- [bliss-audio](https://github.com/bliss-rs/bliss-rs) powers the audio analysis used by Smart DJ. Its Rust adapter and exact upstream pin are documented in the [Smart DJ source](Enhancements/December/Music/SmartDj/BlissWorker). The adapter carries its own GPL-3.0-only notice.
+- [TagLibSharp](https://github.com/mono/taglib-sharp/tree/b5ae84f2e84087bf160bb0471420200dd2b5d809) reads and writes supported media tags. [NetVips](https://github.com/kleisauke/net-vips) and [libvips](https://github.com/libvips/libvips) support additional picture decoding. The installer ships Microsoft .NET Desktop Runtime 8.0.31.
+
 ## License boundaries
 
 Our own subsequent contributions use [0BSD](LICENSE). Microsoft material, inherited dark-theme work and dependencies are excluded from that grant. The unknown dark creator's identity and redistribution terms remain unestablished; acknowledgment is not a permission grant. See [LICENSE-SCOPE.md](LICENSE-SCOPE.md).

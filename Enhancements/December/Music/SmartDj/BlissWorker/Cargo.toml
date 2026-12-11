@@ -1,0 +1,22 @@
+[package]
+name = "zune-bliss-worker"
+version = "0.1.0"
+edition = "2021"
+license = "GPL-3.0-only"
+default-run = "zune-bliss-worker"
+
+[features]
+qualification = ["bliss-audio/symphonia-wav"]
+
+[[bin]]
+name = "qualification-decode"
+path = "src/qualification_decode.rs"
+required-features = ["qualification"]
+
+[dependencies]
+bliss-audio = { path = "vendor/bliss-rs", default-features = false, features = ["analysis"] }
+serde_json = "1.0"
+
+[profile.release]
+opt-level = 3
+codegen-units = 1
