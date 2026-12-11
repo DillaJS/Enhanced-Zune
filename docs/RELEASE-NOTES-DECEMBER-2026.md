@@ -24,4 +24,4 @@ This update expands what you can play and organize in Zune, brings music discove
 | Enhanced-Zune-Setup.exe | B6B6A684691D5ADBF593B32DEB64582F803A1B6D72A927B25E67DEFE1D651A38 |
 | Enhanced-Zune-Recovery.exe | 5DC666D2AB520F48DF64711566B3674F2210C2CCEF3D643C51ED1704F6ED9A38 |
 
-[Credits and license scope](../CREDITS.md)
+[Credits and license scope](../CREDITS.md) · [Bundled dependency notices and sources](DECEMBER-BINARY-NOTICES.md)

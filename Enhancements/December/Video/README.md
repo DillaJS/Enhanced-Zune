@@ -7,7 +7,7 @@
 
 ## Build the native backend
 
-Use Zig 0.15.2 on x64 Windows, the compatible OriginalEvrSink import library, and the pinned libmpv development package. That archive omits the Direct3D 11 header. Add the matching upstream header to its own `include/mpv` directory before building. [Development package](https://github.com/zhongfly/mpv-winbuild/releases/tag/2026-11-02-a687796d9d) · [Direct3D 11 header](https://github.com/mpv-player/mpv/blob/a687796d9d0efded1787d497167facd462b8f2ee/include/mpv/render_d3d11.h)
+Use Zig 0.15.2 on x64 Windows, the compatible OriginalEvrSink import library, and libmpv development files for the pinned mpv revision. See the [binary notices](../../../docs/DECEMBER-BINARY-NOTICES.md) for the original archive hash and build recipe. That archive omits the Direct3D 11 header. Add the matching upstream header to its own `include/mpv` directory before building. [Publisher release](https://github.com/zhongfly/mpv-winbuild/releases/tag/2026-11-02-a687796d9d) · [Direct3D 11 header](https://github.com/mpv-player/mpv/blob/a687796d9d0efded1787d497167facd462b8f2ee/include/mpv/render_d3d11.h)
 
 Run from this directory with caller-provided paths. The output goes to your working directory.
 

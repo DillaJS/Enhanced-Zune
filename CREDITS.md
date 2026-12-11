@@ -26,7 +26,7 @@ The optional crossfade helper uses NAudio 2.2.1 and the Microsoft .NET runtime. 
 
 ## December engines and dependencies
 
-- [mpv/libmpv](https://github.com/mpv-player/mpv/tree/a687796d9d0efded1787d497167facd462b8f2ee) powers video playback. The frozen installer uses the GPL/full x64 build from [zhongfly/mpv-winbuild](https://github.com/zhongfly/mpv-winbuild/releases/tag/2026-11-02-a687796d9d). Its [build workflow record](https://github.com/zhongfly/mpv-winbuild/actions/runs/41391545844) identifies how that binary was built.
+- [mpv/libmpv](https://github.com/mpv-player/mpv/tree/a687796d9d0efded1787d497167facd462b8f2ee) powers video playback. The frozen installer uses the GPL/full x64 build from [zhongfly/mpv-winbuild](https://github.com/zhongfly/mpv-winbuild/releases/tag/2026-11-02-a687796d9d). See the [binary dependency notices](docs/DECEMBER-BINARY-NOTICES.md) for the original archive hash, source and build recipe.
 - [FFmpeg](https://ffmpeg.org/) decodes audio, and [FFmpeg.AutoGen](https://github.com/Ruslan-B/FFmpeg.AutoGen) supplies the managed bindings. The Music payload includes separate license files for both.
 - [NAudio](https://github.com/naudio/NAudio) supplies the Windows audio output integration. [SoundTouch.Net](https://github.com/owoudenberg/soundtouch.net) supplies time stretching for adjustable playback speed.
 - [bliss-audio](https://github.com/bliss-rs/bliss-rs) powers the audio analysis used by Smart DJ. Its Rust adapter and exact upstream pin are documented in the [Smart DJ source](Enhancements/December/Music/SmartDj/BlissWorker). The adapter carries its own GPL-3.0-only notice.

@@ -2,7 +2,7 @@
 
 Enhanced Zune extends the original Microsoft Zune desktop application for Windows 10 and 11. Play more formats, discover music in your own library, organize movies and TV shows, and make Zune look and work the way you want.
 
-[Features](FEATURES.md) · [Installation](INSTALLING.md) · [Build from source](BUILDING.md) · [Changelog](CHANGELOG.md) · [Previously published releases](https://github.com/DillaJS/Enhanced-Zune/releases)
+[Download December release](https://github.com/DillaJS/Enhanced-Zune/releases/tag/v2026.12.11) · [Features](FEATURES.md) · [Installation](INSTALLING.md) · [Build from source](BUILDING.md) · [Changelog](CHANGELOG.md)
 
 ![Enhanced Zune Collection with the Dark theme](docs/images/collection-dark.png)
 
